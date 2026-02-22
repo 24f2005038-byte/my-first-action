@@ -1,0 +1,16 @@
+name: Hello World Action  # Workflow name (shows in Actions tab)
+
+on: [push]  # Triggers on any push to any branch
+
+jobs:
+  test:
+    runs-on: ubuntu-latest  # Free GitHub-provided virtual machine (runner)
+    steps:
+      - name: Checkout code  # Step 1: Download your repo
+        uses: actions/checkout@v4
+        
+      - name: 24f2005038@ds.study.iitm.ac.in  # REQUIRED: Your email in step name
+        run: echo "Hello from GitHub Actions by GUHAN GURUMOORTHY!"
+        
+      - name: List files  # Bonus step: Shows it worked
+        run: ls -la
